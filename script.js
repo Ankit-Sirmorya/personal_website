@@ -33,6 +33,7 @@ document.addEventListener('DOMContentLoaded', async function() {
   const navDetails = {
     'intro': 'homeOption',
     'aboutDetails': 'aboutMeOption',
+    'recognition': 'recognitionOption',
     'mentoring': 'mentoringOption',
     'writing': 'writingOption',
     'speaking': 'speakingOption',

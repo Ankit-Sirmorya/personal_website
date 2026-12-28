@@ -19,11 +19,6 @@
     </div>
     <div class="mobile-mask" id="mobileMask"></div>
     <nav class="nav" id="navMain">
-      <div class="halfCircle"></div>
-      <div class="profile-image">
-        <img src="./Ankit-Sirmorya-ProfilePic.jpg"
-          alt="Profile Image" />
-      </div>
       <div class="profile-name">
         <h2>Ankit Sirmorya</h2>
       </div>
@@ -35,6 +30,10 @@
         <div class="nav__item" id="aboutMeOption">
           <a id="aboutMeOptionA" href="#aboutDetails"  onclick="navClick('aboutMeOption','aboutDetails')"><i class="fa fa-address-book" aria-hidden="true"></i>
           <span>ABOUT ME</span></a>
+        </div>
+        <div class="nav__item" id="recognitionOption">
+          <a id="recognitionOptionA" href="#recognition"  onclick="navClick('recognitionOption','recognition')"><i class="fa fa-trophy" aria-hidden="true"></i>
+          <span>RECOGNITION</span></a>
         </div>
         <div class="nav__item" id="mentoringOption">
           <a id="mentoringOptionA" href="#mentoring"  onclick="navClick('mentoringOption','mentoring')"><i class="fa fa-laptop" aria-hidden="true"></i>
@@ -73,32 +72,17 @@
           <header>
             <h1>👋 Hello, I am</h1>
             <h2>Ankit Sirmorya</h2>
-            <h3>Engineering Leader & Mentor</h3>
+            <h3>I build and lead teams shipping agentic AI products</h3>
           </header>
           <p>
-            I am an experienced engineering leader who is currently working as a
-            Senior ML Engineering Manager at <a href="https://www.upwork.com">Zillow</a>. Before joining Zillow, I spent over 8 years at Amazon, where I started as a college hire SDE and grew to become an Engineering Manager in the Amazon Core Personalization team, which was my last role at the company.
-          </p>
-          <p>
-            I hold an <a href="https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-first-preference-eb-1"> Extraordinary Ability (EB1A) visa </a> in the field of Applied AI and have patents, published research papers, and conference presentations in the field.
-          </p>
-          <p>
-            I enjoy <a href="#">mentoring</a> engineering managers, engineers and data scientists 
-            looking to take their skills and careers to the next level.
-          </p>
-          <p>
-            I also enjoy speaking at tech conferences and I write on a Substack
-            called <a href="#">PrepVector</a> on ML Engineering.
-          </p>
-          <p>
-            In addition to my work with individuals, I enjoy chatting with &
-            advising startup founders (in the AI, Health Tech, and Consumer space)
-            and doing some Angel investing.
+            I am a Senior Manager of Data & ML Engineering at <a href="https://www.zillow.com">Zillow</a>, after more than 8 years at Amazon working on personalization and Alexa.
+            I hold <a href="#recognition" onclick="navClick('recognitionOption','recognition')">two US patents</a>, write about ML engineering on <a href="https://prepvector.substack.com/">PrepVector</a>, and
+            <a href="#mentoring" onclick="navClick('mentoringOption','mentoring')">mentor</a> engineers and engineering managers.
           </p>
         </div>
         <div class="intro-image">
-          <img src="./Image2.jpeg"
-            alt="Sebastiano Armeli speaking at a conference" />
+          <img src="./assets/ankit-portrait.jpg" width="600" height="600"
+            alt="Ankit Sirmorya" />
         </div>
       </section>
       <section id="aboutDetails" class="about">
@@ -106,23 +90,21 @@
           <h1>ABOUT ME .</h1>
         </div>
         <div class="about-content">
-          <div class="about-image">
-            <img src="./Image1.jpg"
-              alt="Sebastiano Armeli" />
-          </div>
           <div class="about-text">
             <p>
-              I am an engineering leader currently at
-              <a href="https://www.zillow.com">Zillow</a> where I work as a
-              Senior ML Engineering Manager leading the Zillow Premier Agent AI group. We help craft and build platform technologies, data sets, and features that help Zillow premier agents better understand the needs of their customers. We leverage machine learning and clickstream data to help agents identify buyers who appear to be high-intent-to-buy in the near future, allowing agents to plan their nurturing efforts accordingly. 
+              I am a Senior Manager of Data & ML Engineering at
+              <a href="https://www.zillow.com">Zillow</a>, where my team builds AI for <a href="https://www.followupboss.com">Follow Up Boss</a>, the real estate CRM Zillow acquired in 2023. We have shipped features such as
+              <a href="https://help.followupboss.com/hc/en-us/articles/37957434220055-Smart-Actions">Smart Actions</a>, which reviews calls and texts and suggests CRM updates for agents to approve, and
+              <a href="https://help.followupboss.com/hc/en-us/articles/30282773055127-Smart-Summary">Smart Summary</a>, which recaps a lead's history and suggests next tasks. My work spans agentic workflows, LLM evaluation and the event data pipelines behind them.
             </p>
             <p>
-              
-              Prior to this, I was at Amazon for over 8 years, where I led teams in the field of Applied AI, working on projects ranging from personalizing social shopping experiences (Amazon Inspire, Shop by Interest) and product detail pages to generating product recommendations and improving customers' voice shopping experiences in organizations like 
-               <a href="https://aws.amazon.com/personalize/">Amazon Core Personalization</a>,
-              <a href="https://www.amazon.com/Amazon-Devices/b?ie=UTF8&node=2102313011">Amazon Device & Accessories</a>, and
-              <a href="https://www.amazon.com/alexa-voice-shopping/b?ie=UTF8&node=14552177011">Alexa Voice Shopping</a>
-             .
+              Before joining Zillow in 2024, I spent over 8 years at Amazon, starting as a college hire SDE and growing to become an Engineering Manager. In Core Personalization, I led the team behind the Interest Graph, a knowledge graph connecting customers, products and video content to interests, which personalized
+              <a href="https://techcrunch.com/2022/12/08/amazon-launches-inspire-a-tiktok-like-shopping-feed-that-supports-both-photos-and-videos/">Amazon Inspire</a>, the photo and video shopping feed. Earlier, in
+              <a href="https://www.amazon.com/alexa-voice-shopping/b?ie=UTF8&node=14552177011">Alexa Voice Shopping</a>, I worked on personalized notifications, hints and reorder recommendations for Alexa devices.
+            </p>
+            <p>
+              I have an MS in Computer Science from the University of Florida and a BS in Computer Science from NIT Raipur, India. I hold an
+              <a href="https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-first-preference-eb-1">Extraordinary Ability (EB1A) visa</a> in the field of Applied AI and am a Fellow of the British Computer Society.
             </p>
             <p>
               Throughout my career, I have demonstrated a solid ability to manage
@@ -138,9 +120,37 @@
               Engineering Management and Leadership.
             </p>
             <p>
-              I like talking to startups about new ideas and possibly advise or
-              invest in them.
+              I like talking to startup founders, especially in AI, Health Tech and Consumer, and I advise and invest in some of them.
             </p>
+          </div>
+        </div>
+      </section>
+      <section id="recognition" class="mentoring">
+        <div class="mentoring-title">
+          <h1 class="underline-with-circle">PATENTS & RECOGNITION</h1>
+        </div>
+        <div class="mentoring-content">
+          <div class="mentoring-platform">
+            <div class="platform-details">
+              <h2>Patents</h2>
+              <p><a href="https://patents.justia.com/patent/12704942">Mapping content to interests for items provided via a network resource</a> (US 12,704,942, granted 2026)</p>
+              <p><a href="https://patents.justia.com/patent/11790049">Techniques for improving machine-learning accuracy and convergence</a> (US 11,790,049, granted 2023)</p>
+            </div>
+          </div>
+          <div class="mentoring-platform">
+            <div class="platform-details">
+              <h2>Publications</h2>
+              <p><a href="https://www.ijcaonline.org/archives/volume184/number18/32415-2022922164/">Review of Deep Learning: Architectures, Applications and Challenges</a> (International Journal of Computer Applications, 2022)</p>
+              <p><a href="https://www.ijcaonline.org/archives/volume184/number8/32346-32346-2022922049/">NLP Review: Architectures, Techniques, Applications and Challenges</a> (International Journal of Computer Applications, 2022)</p>
+            </div>
+          </div>
+          <div class="mentoring-platform">
+            <div class="platform-details">
+              <h2>Awards</h2>
+              <p>American Business Awards, Technology Professional of the Year (2023)</p>
+              <p><a href="https://analyticsindiamag.com/ai-features/40-under-40-data-scientists-2022-who-are-they">Analytics India Magazine, 40 Under 40 Data Scientists</a> (2022)</p>
+              <p>Internet 2.0 Conference, Outstanding Leadership Award (2022)</p>
+            </div>
           </div>
         </div>
       </section>
@@ -150,13 +160,14 @@
           <p>
             I believe mentorship is key for self-improvement. Everyone should ask
             for help to mentors or coaches. I share my experience and thoughts with
-            mentees on different platforms:
+            mentees on different platforms, including Topmate and <a href="https://mentorcruise.com/mentor/ankitsirmorya/" style="color:#1e90ff">MentorCruise</a>.
+            I am also a startup mentor at UChicago Booth and IIT Bombay.
           </p>
         </div>
         <div class="mentoring-content">
 
           <div class="mentoring-platform">
-            <img src="https://pbs.twimg.com/profile_images/1818647858729361408/Cwh8vC2k_400x400.jpg"
+            <img src="./assets/topmate-logo.svg" width="80"
               alt="Topmate Logo" />
             <div class="platform-details">
               <h2>Topmate</h2>
@@ -171,60 +182,45 @@
         <div class="writing-title">
           <h1 class="underline-with-circle">WRITING</h1>
         </div>
-        <div class="writing-content">
-          <div class=" blog-grid">
-            <div class="blog-img">
-              <a href="https://prepvector.substack.com/p/evolution-of-ml-engineering-role"><img title="Evolution of ML Engineering"
-                  alt="Evolution of ML Engineering"
-                  src="https://substackcdn.com/image/fetch/w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4500ed1e-61c3-483c-a45e-80d821f4ec49_1282x958.png" style="max-width:90%"/></a>
-            </div>
-            <div class="blog-info">
-              <span class="meta">PrepVector Substack</span>
-              <h4>
-                <a href="https://prepvector.substack.com/p/evolution-of-ml-engineering-role">Evolution of ML Engineering</a>
-              </h4>
-            </div>
-          </div>
-          <div class=" blog-grid">
-            <div class="blog-img">
-              <a href="https://prepvector.substack.com/p/from-swe-to-mle-strategies-and-tips"><img title="From SWE to MLE: Strategies and Tips for Transition"
-                  alt="From SWE to MLE: Strategies and Tips for Transition"
-                  src="https://substackcdn.com/image/fetch/w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc4faa68d-dbad-4f60-b110-13805877783f_605x372.png" style="max-width:80%"/></a>
-            </div>
-            <div class="blog-info">
-              <span class="meta">PrepVector Substack</span>
-              <h4>
-                <a href="https://prepvector.substack.com/p/from-swe-to-mle-strategies-and-tips">From SWE to MLE: Strategies and Tips for Transition</a>
-              </h4>
-            </div>
-          </div>
-          <div class=" blog-grid">
-            <div class="blog-img">
-              <a href="https://pub.towardsai.net/applications-of-deep-learning-in-health-informatics-52fdfbd5ae0a"><img title="Applications of Deep Learning in Health Informatics"
-                  alt="Applications of Deep Learning in Health Informatics"
-                  src="https://miro.medium.com/v2/resize:fit:1258/format:webp/0*CtYc3fnYqKUx2JeS.png" style="max-width:80%"/></a>
-            </div>
-            <div class="blog-info">
-              <span class="meta">Towards AI</span>
-              <h4>
-                <a href="https://pub.towardsai.net/applications-of-deep-learning-in-health-informatics-52fdfbd5ae0a">Applications of Deep Learning in Health Informatics</a>
-              </h4>
-            </div>
-          </div>
-          <div class=" blog-grid">
-            <div class="blog-img">
-              <a href="https://highscalability.com/designing-uber/"><img title="Designing Uber"
-                  alt="Designing Uber"
-                  src="https://highscalability.com/content/images/2024/02/51843562810_13205e9fc5.jpg" style="max-width:50%"/></a>
-            </div>
-            <div class="blog-info">
-              <span class="meta">High Scalability</span>
-              <h4>
-                <a href="https://highscalability.com/designing-uber/">Design Uber</a>
-              </h4>
-            </div>
-          </div>
-
+          <ul class="article-list">
+            <li>
+              <a href="https://prepvector.substack.com/p/evolution-of-ml-engineering-role">Evolution of ML Engineering</a>
+              <span class="meta">PrepVector · 2024</span>
+            </li>
+            <li>
+              <a href="https://prepvector.substack.com/p/from-swe-to-mle-strategies-and-tips">From SWE to MLE: Strategies and Tips for Transition</a>
+              <span class="meta">PrepVector · 2024</span>
+            </li>
+            <li>
+              <a href="https://pub.towardsai.net/cv-in-autonomous-vehicles-b9cbc2156e3c">CV in Autonomous Vehicles</a>
+              <span class="meta">Towards AI · 2023</span>
+            </li>
+            <li>
+              <a href="https://pub.towardsai.net/applications-of-deep-learning-in-health-informatics-52fdfbd5ae0a">Applications of Deep Learning in Health Informatics</a>
+              <span class="meta">Towards AI · 2023</span>
+            </li>
+            <li>
+              <a href="https://towardsai.com/p/l/intro-to-mlops-using-amazon-sagemaker">Intro to MLOps using Amazon SageMaker</a>
+              <span class="meta">Towards AI · 2022</span>
+            </li>
+            <li>
+              <a href="https://highscalability.com/designing-uber/">Designing Uber</a>
+              <span class="meta">High Scalability · 2022</span>
+            </li>
+          </ul>
+          <details class="more-articles">
+            <summary>More articles</summary>
+          <ul class="article-list">
+            <li>
+              <a href="https://towardsai.com/p/l/fastml-accelerate-model-building">FastML: Accelerate Model Building</a>
+              <span class="meta">Towards AI · 2022</span>
+            </li>
+            <li>
+              <a href="https://towardsai.com/p/l/deep-dive-of-tablenet">Deep Dive of TableNet</a>
+              <span class="meta">Towards AI · 2022</span>
+            </li>
+          </ul>
+          </details>
       </section>
       <div class="substack-link">
         <a class="px-btn px-btn-theme" href="https://prepvector.substack.com/">PrepVector -
@@ -242,7 +238,7 @@
                   src="https://mlconf.com/wp-content/uploads/2023/03/ml-conf-avatar-blue-w-tagline.jpg" style="max-width:50%"/></a>
             </div>
             <div class="blog-info">
-              <span class="meta">ML Conf, New York, USA</span>
+              <span class="meta">MLconf, New York, USA, March 2023</span>
               <h4>
                 <a href="https://mlconf.com/speakers/ankit-sirmorya/">Best MLOps practices using AWS SageMaker</a>
               </h4>
@@ -255,7 +251,7 @@
                   src="https://www.zlti.com/wp-content/uploads/2023/08/ai4-2023.png" style="max-width:70%"/></a>
             </div>
             <div class="blog-info">
-              <span class="meta">Ai4, Las Vegas, USA</span>
+              <span class="meta">Ai4, Las Vegas, USA, August 2022</span>
               <h4>
                 <a href="https://www.youtube.com/watch?v=jirmq-aFz0A">Diversity Bias in AI
                 </a>
@@ -264,14 +260,14 @@
           </div>
           <div class=" blog-grid">
             <div class="blog-img">
-              <a href="https://www.youtube.com/watch?v=b40NdEsXGmA"><img title="Staying active"
-                  alt="Staying active"
-                  src="https://pbs.twimg.com/profile_images/1101839875177766913/jaLelEhO_400x400.png" style="max-width:90%"/></a>
+              <a href="https://www.youtube.com/watch?v=1Qp05oNGk4Q"><img title="MentorKart"
+                  alt="MentorKart logo"
+                  src="./assets/mentorkart-logo.png" style="max-width:90%; height:200px; padding:16px 40px 92px; background:#fff"/></a>
             </div>
             <div class="blog-info">
               <span class="meta">MentorKart, New Delhi, India</span>
               <h4>
-                <a href="https://www.youtube.com/watch?v=b40NdEsXGmA">Career in Data Science</a>
+                <a href="https://www.youtube.com/watch?v=1Qp05oNGk4Q">Career in Data Science</a>
               </h4>
             </div>
           </div>
