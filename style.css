@@ -1277,3 +1277,12 @@ section.intro {
 #writing {
     width: auto;
 }
+
+.platform-details .patent-meta {
+    font-size: 0.85em;
+    opacity: 0.7;
+}
+
+.platform-details .patent-meta:not(:last-child) {
+    margin-bottom: 18px;
+}
